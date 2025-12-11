@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Crowdfunding Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Crowdfunding Platform</h1>
+</header>
+
+<section class="create-section">
+    <h2>Create a Project</h2>
+    <form id="projectForm">
+        <input type="text" id="title" placeholder="Project Title" required>
+        <textarea id="description" placeholder="Project Description" required></textarea>
+        <input type="number" id="goal" placeholder="Funding Goal ($)" required>
+        <button type="submit">Create Project</button>
+    </form>
+</section>
+
+<hr>
+
+<section class="project-list">
+    <h2>Projects</h2>
+    <div id="projects"></div>
+</section>
+
+<script src="script.js"></script>
+</body
